@@ -1,0 +1,104 @@
+/* ============================================
+   AP MEADOWS - Responsive Media Queries
+   Mobile-first approach
+   ============================================ */
+
+/* ---------- max-width: 1200px ---------- */
+@media (max-width: 1200px) {
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .amenity-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--space-xl); }
+  .room-grid { grid-template-columns: 1fr; }
+  .room-card { grid-template-columns: 1fr 1fr; }
+  .pricing-cards { gap: var(--space-md); }
+  .experience-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- max-width: 1024px ---------- */
+@media (max-width: 1024px) {
+  .nav-links { display: none; }
+  .header-phone { display: none; }
+  .hamburger { display: flex; }
+  .stats-bar__inner { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .about-image img { height: 360px; }
+  .specs-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr 1fr; }
+  .pricing-cards { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+  .pricing-card--featured { transform: none; }
+  .pricing-card--featured:hover { transform: translateY(-4px); }
+}
+
+/* ---------- max-width: 768px ---------- */
+@media (max-width: 768px) {
+  :root { --header-height: 64px; }
+  .section { padding: var(--space-3xl) 0; }
+  .features-grid { grid-template-columns: 1fr; }
+  .amenity-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-row { grid-template-columns: 1fr; }
+  .hero__title { font-size: clamp(2rem, 7vw, 2.8rem); }
+  .hero__desc { font-size: 0.95rem; }
+  .hero__dots { display: none; }
+  .hero__scroll-indicator { display: none; }
+  .room-card { grid-template-columns: 1fr; }
+  .room-card:nth-child(even) .room-card__image { order: 0; }
+  .room-card__image { min-height: 220px; }
+  .cta-banner { padding: var(--space-2xl) var(--space-lg); }
+  .experience-grid { grid-template-columns: 1fr; }
+  .offer-grid { grid-template-columns: 1fr; }
+  .offer-card { grid-template-columns: 140px 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .page-hero { height: 40vh; min-height: 300px; }
+  .map-container { height: 300px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .btn-whatsapp span { display: none; }
+}
+
+/* ---------- max-width: 480px ---------- */
+@media (max-width: 480px) {
+  .container { padding: 0 var(--space-md); }
+  .section { padding: var(--space-2xl) 0; }
+  .stats-bar__inner { grid-template-columns: 1fr 1fr; }
+  .stat-item { padding: var(--space-md); }
+  .stat-item__value { font-size: 1.2rem; }
+  .amenity-grid { grid-template-columns: 1fr; }
+  .gallery-grid { 
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    gap: var(--space-sm);
+    padding: 0 var(--space-md) var(--space-lg);
+    margin: 0 calc(var(--space-md) * -1);
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .gallery-grid::-webkit-scrollbar { display: none; }
+  .gallery-item {
+    flex: 0 0 calc(100% - 40px);
+    scroll-snap-align: start;
+    height: 300px;
+  }
+  .gallery-item img { height: 100%; width: 100%; object-fit: cover; }
+  .hero__actions { flex-direction: column; }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+  .hero__badge { font-size: 0.7rem; }
+  .btn { padding: 12px 24px; font-size: 0.85rem; }
+  .btn--lg { padding: 14px 30px; }
+  .offer-card { grid-template-columns: 1fr; }
+  .offer-card__image { height: 180px; }
+  .newsletter-form { flex-direction: column; }
+  .floating-whatsapp { bottom: 20px; right: 20px; width: 48px; height: 48px; font-size: 1.2rem; }
+  .booking-form { padding: var(--space-lg); }
+  .virtual-tour { height: 300px; }
+  .testimonial-card { padding: var(--space-lg); }
+  .testimonial-card__quote { font-size: 1.05rem; }
+}
+
+/* ---------- Landscape Mobile ---------- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: 100vh; }
+  .hero__title { font-size: 1.8rem; }
+  .hero__desc { font-size: 0.85rem; margin-bottom: var(--space-md); }
+}

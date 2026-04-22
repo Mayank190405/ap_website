@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.apmeadows.com/sitemap.xml
+
+# Disallow admin/temp directories
+Disallow: /assets/documents/
